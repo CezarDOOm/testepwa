@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>D NATURE Festival 2026</title>
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#000000">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <img src="images/logo.png" alt="D NATURE" class="logo">
+    <h1>D NATURE<br>FESTIVAL 2026</h1>
+  </header>
+
+  <nav>
+    <a href="#lineup">Line-up</a>
+    <a href="#mapa">Mapa</a>
+    <a href="#patrocinadores">Patrocinadores</a>
+    <a href="#info">Info</a>
+  </nav>
+
+  <main>
+    <section id="lineup" class="card">
+      <h2>Line-up</h2>
+      <strong>Sábado</strong><br>14:00 DJ abertura · 14:30 Artista 1 · 16:00 Artista 2 · 17:30 Artista 3 · 19:00 Headliner Nacional<br><br>
+      <strong>Domingo</strong><br>11:00 DJ abertura · 11:30 Artista 1 · 13:00 Artista 2 · 14:30 Artista 3 · 16:00 Headliner Nacional
+    </section>
+
+    <section id="mapa" class="card">
+      <h2>Mapa do Evento</h2>
+      <img src="images/mapa.jpg" alt="Mapa fictício">
+    </section>
+
+    <section id="patrocinadores" class="card">
+      <h2>Patrocinadores</h2>
+      <img src="images/pat1.png">
+      <img src="images/pat2.png">
+      <img src="images/pat3.png">
+      <img src="images/pat4.png">
+    </section>
+  </main>
+
+  <!-- POP-UP PATROCINADOR -->
+  <div id="popup">
+    <div class="popup-content">
+      <img src="images/pat1.png" style="width:60%;">
+      <h3>Ganhe garrafa reutilizável GRÁTIS</h3>
+      <p>GreenEnergy – estande principal</p>
+      <button onclick="document.getElementById('popup').style.display='none'">IR ATÉ LÁ →</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

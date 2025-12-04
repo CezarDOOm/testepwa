@@ -1,0 +1,11 @@
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('sw.js');
+}
+
+// Pop-up só na primeira visita
+if (!localStorage.getItem('popupSeen')) {
+  setTimeout(() => {
+    document.getElementById('popup').style.display = 'block';
+    localStorage.setItem('popupSeen', 'true');
+  }, 4000);
+}
