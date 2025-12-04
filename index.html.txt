@@ -10,7 +10,8 @@
 </head>
 <body>
   <header>
-    <img src="images/logo.png" alt="D NATURE" class="logo">
+    <!-- SEU LOGO OFICIAL -->
+    <img src="https://i.imgur.com/Q6ppnLc.png" alt="D NATURE" class="logo">
     <h1>D NATURE<br>FESTIVAL 2026</h1>
   </header>
 
@@ -18,37 +19,40 @@
     <a href="#lineup">Line-up</a>
     <a href="#mapa">Mapa</a>
     <a href="#patrocinadores">Patrocinadores</a>
-    <a href="#info">Info</a>
   </nav>
 
   <main>
     <section id="lineup" class="card">
       <h2>Line-up</h2>
-      <strong>Sábado</strong><br>14:00 DJ abertura · 14:30 Artista 1 · 16:00 Artista 2 · 17:30 Artista 3 · 19:00 Headliner Nacional<br><br>
-      <strong>Domingo</strong><br>11:00 DJ abertura · 11:30 Artista 1 · 13:00 Artista 2 · 14:30 Artista 3 · 16:00 Headliner Nacional
+      <strong>Sábado</strong><br>
+      14:00 DJ abertura · 14:30 Artista 1 · 16:00 Artista 2 · 17:30 Artista 3 · 19:00 Headliner Nacional<br><br>
+      <strong>Domingo</strong><br>
+      11:00 DJ abertura · 11:30 Artista 1 · 13:00 Artista 2 · 14:30 Artista 3 · 16:00 Headliner Nacional
     </section>
 
     <section id="mapa" class="card">
       <h2>Mapa do Evento</h2>
-      <img src="images/mapa.jpg" alt="Mapa fictício">
+      <!-- SEU MAPA 3D -->
+      <img src="https://i.imgur.com/T4wBxZm.jpg" alt="Mapa 3D do festival">
     </section>
 
     <section id="patrocinadores" class="card">
       <h2>Patrocinadores</h2>
-      <img src="images/pat1.png">
-      <img src="images/pat2.png">
-      <img src="images/pat3.png">
-      <img src="images/pat4.png">
+      <div class="logos">
+        <img src="https://i.imgur.com/z0tST2C.png" alt="Patrocinador 1">
+        <img src="https://i.imgur.com/vyqkta4.png" alt="Patrocinador 2">
+        <img src="https://i.imgur.com/UGZ28QS.png" alt="Patrocinador 3">
+        <img src="https://i.imgur.com/aydzoTS.png" alt="Patrocinador 4">
+      </div>
     </section>
   </main>
 
-  <!-- POP-UP PATROCINADOR -->
+  <!-- POP-UP DO PRIMEIRO PATROCINADOR -->
   <div id="popup">
     <div class="popup-content">
-      <img src="images/pat1.png" style="width:60%;">
-      <h3>Ganhe garrafa reutilizável GRÁTIS</h3>
-      <p>GreenEnergy – estande principal</p>
-      <button onclick="document.getElementById('popup').style.display='none'">IR ATÉ LÁ →</button>
+      <img src="https://i.imgur.com/z0tST2C.png" style="width:70%;">
+      <h3>Brinde exclusivo no estande!</h3>
+      <button onclick="document.getElementById('popup').style.display='none'">IR PARA O ESTANDE →</button>
     </div>
   </div>
 
